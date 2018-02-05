@@ -1,0 +1,5 @@
+Dame Katherine Jane Grainger DBE (born 12 November 1975) is a British rower and with five Olympic medals is Great Britain's most decorated female Olympian. She is a 2012 Summer Olympics gold medallist, four-times Olympic silver medallist and six-times World Champion.[2] Since 2015 she has been chancellor of Oxford Brookes University.
+
+Grainger first won silver at the Sydney Olympics in 2000 in the woman's Quadruple Sculls. In Athens in 2004, she won silver in the coxless pairs. In Beijing 2008 she won her third silver, again in the Quadruple Sculls.
+
+At the London Olympics 2012, Anna Watkins and Grainger broke the Olympic record as they qualified for the Double Sculls final, before going on to win the gold medal. Grainger secured a silver medal at the Rio Olympic Games 2016 with Victoria Thornley, after a two-year break from the sport. Grainger has won eight medals at World Championships, between 1997 and 2011.
